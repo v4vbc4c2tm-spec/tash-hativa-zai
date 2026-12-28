@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17142b"><title>משרד ת״ש | חטיבת ההפעלה ז״י</title>
+<style>
+:root{--ink:#211d36;--muted:#77748a;--purple:#7054a6;--lav:#eee9f7;--line:#e9e6ef;--bg:#f7f6fa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,sans-serif;line-height:1.65}
+.top{background:#17142b;color:white;padding:14px 5vw;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:12px;font-weight:bold}.logo{width:44px;height:44px;border:2px solid #c7b5e8;border-radius:50%;display:grid;place-items:center;color:#e4d8fa;font-size:12px}
+.brand small{display:block;color:#c9c3d7;font-weight:normal;font-size:12px}nav{display:flex;gap:18px;font-size:13px}nav a{color:#eee9f7;text-decoration:none}
+.hero{padding:62px 6vw 48px;background:linear-gradient(130deg,#201b3b,#49376b 70%,#7054a6);color:white}
+.hero>div,.wrap{max-width:1080px;margin:auto}.eyebrow{color:#d9c9f4}.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.15;margin:12px 0}.hero p{max-width:650px;color:#eee9f7}.cta{display:inline-block;background:white;color:#33264f;padding:11px 20px;border-radius:12px;font-weight:bold;text-decoration:none}
+.wrap{padding:36px 20px}.head h2{margin:0;font-size:26px}.head p,.muted{color:var(--muted);margin-top:4px}
+.search{width:100%;padding:15px;border:1px solid var(--line);border-radius:14px;font-size:16px;margin-top:15px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}.tile,.panel{background:white;border:1px solid var(--line);border-radius:17px;padding:20px}.tile{min-height:140px;text-decoration:none;color:inherit}.tile h3{margin:10px 0 3px}.tile p{margin:0;color:var(--muted);font-size:13px}.ico{background:var(--lav);color:var(--purple);border-radius:11px;padding:8px;display:inline-block}
+.panel{margin-top:22px}.panel h2{margin:0 0 5px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{background:#faf9fc;border-radius:12px;padding:15px}.step b{display:block}.num{color:var(--purple);font-weight:bold;font-size:13px}
+details{border-top:1px solid var(--line);padding:13px 0}summary{font-weight:bold;cursor:pointer}details p{color:var(--muted)}
+.checks label{display:block;padding:8px 0;border-bottom:1px solid var(--line)}input[type=checkbox]{accent-color:var(--purple)}
+.notice{background:#f2eef8;border-right:4px solid var(--purple);padding:13px;border-radius:8px;font-size:13px;margin-top:15px}
+footer{background:#17142b;color:#ddd6e9;padding:26px;text-align:center;font-size:13px}
+@media(max-width:700px){nav{display:none}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.wrap{padding:26px 15px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header class="top"><a class="brand" href="#"><span class="logo">ת״ש</span><span>משרד ת״ש<small>חטיבת ההפעלה ז״י</small></span></a><nav><a href="#topics">נושאים</a><a href="#process">תהליך טיפול</a><a href="#docs">צ׳ק־ליסט</a><a href="#contact">יצירת קשר</a></nav></header>
+<section class="hero"><div><div class="eyebrow">חטיבת ההפעלה · זרוע היבשה</div><h1>המידע שצריך.<br>במקום אחד.</h1><p>מרכז מידע, הכוונה וכלים לחיילים ולמפקדים בנושאי תנאי שירות, זכויות, סיוע וליווי לאורך השירות.</p><a class="cta" href="#topics">לכניסה לנושאים ←</a></div></section>
+<main class="wrap">
+<section id="topics"><div class="head"><h2>איך אפשר לעזור?</h2><p>חפשו נושא או בחרו באחד התחומים.</p></div><input class="search" id="search" placeholder="חיפוש: חייל בודד, סיוע כלכלי, חופשה, מסמכים..."><div class="grid" id="tiles">
+<a class="tile" data-key="תש תנאי שירות הקלות" href="#process"><span class="ico">⌂</span><h3>תנאי שירות</h3><p>הכוונה בנושא הקלות ת״ש והתאמות שירות.</p></a>
+<a class="tile" data-key="בודדים חסרי עורף משפחתי אוכלוסיות" href="#special"><span class="ico">♡</span><h3>אוכלוסיות וליווי</h3><p>מענים מותאמים וליווי לאורך השירות.</p></a>
+<a class="tile" data-key="כלכלה סיוע מענקים הלוואות" href="#support"><span class="ico">₪</span><h3>סיוע כלכלי</h3><p>ערוצי סיוע ובירור צרכים כלכליים.</p></a>
+<a class="tile" data-key="חופשות מיוחדות היתר עבודה" href="#leave"><span class="ico">◷</span><h3>חופשות והיתרים</h3><p>מידע והכוונה בנושא חופשות והיתר עבודה.</p></a>
+<a class="tile" data-key="דיור הלנה מגורים" href="#housing"><span class="ico">⌂</span><h3>דיור והלנה</h3><p>בירור אפשרויות מענה בתחום המגורים.</p></a>
+<a class="tile" data-key="טפסים מסמכים צקליסט" href="#docs"><span class="ico">▤</span><h3>מסמכים וטפסים</h3><p>רשימות הכנה לפני פנייה.</p></a>
+</div><p id="empty" hidden>לא נמצאה התאמה. נסו מילות חיפוש אחרות.</p></section>
+<section class="panel" id="process"><h2>איך מתחילים תהליך?</h2><p class="muted">הכוונה כללית בלבד. יש לפעול לפי ההנחיות והמערכות הצבאיות המעודכנות.</p><div class="steps"><div class="step"><span class="num">שלב 01</span><b>פנייה לסגל הת״ש</b>תארו את הצורך ובקשו הכוונה למסלול המתאים.</div><div class="step"><span class="num">שלב 02</span><b>בירור מסמכים</b>קבלו רשימה מדויקת ועדכנית של המסמכים הנדרשים.</div><div class="step"><span class="num">שלב 03</span><b>הגשה ומעקב</b>הגישו בערוץ המאושר ועקבו מול הגורם המטפל.</div></div></section>
+<section class="panel" id="special"><h2>אוכלוסיות וליווי</h2><p class="muted">מומלץ לפנות לסגל הת״ש גם כשלא בטוחים מהו מסלול הזכאות.</p><details><summary>חיילים בודדים וחסרי עורף משפחתי</summary><p>בירור מעמד, צרכים, מעטפת תמיכה וליווי בהתאם לנסיבות ולהנחיות העדכניות.</p></details><details><summary>מצוקה משפחתית או כלכלית</summary><p>בחינת מענים וסיוע בשיתוף הגורמים המקצועיים.</p></details><details><summary>אוכלוסיות ומצבים ייחודיים</summary><p>התייעצות עם סגל הת״ש לגבי התאמות ומענים רלוונטיים.</p></details></section>
+<section class="panel" id="support"><h2>סיוע כלכלי</h2><p class="muted">המסלול והזכאות נקבעים פרטנית על ידי הגורמים המוסמכים. רכזו תמונת מצב עדכנית וקבלו מסגל הת״ש רשימת מסמכים מתאימה.</p></section>
+<section class="panel" id="leave"><h2>חופשות והיתרי עבודה</h2><p class="muted">סמכויות, תנאים ומכסות עשויים להשתנות. יש לוודא הנחיות עדכניות לפני הגשת בקשה.</p></section>
+<section class="panel" id="housing"><h2>דיור והלנה</h2><p class="muted">במקרה של קושי במגורים או צורך בפתרון הלנה, פנו בהקדם לסגל הת״ש לבחינת המענה המתאים.</p></section>
+<section class="panel" id="docs"><h2>צ׳ק־ליסט אישי להכנה לפנייה</h2><p class="muted">סמנו מה כבר הכנתם. הרשימה כללית ואינה מחליפה רשימת מסמכים רשמית.</p><div class="checks"><label><input type="checkbox"> תיאור קצר של הבקשה והצורך</label><label><input type="checkbox"> אישורים רלוונטיים לפי הנחיית סגל הת״ש</label><label><input type="checkbox"> מסמכים כלכליים, אם נדרשו</label><label><input type="checkbox"> פרטי קשר עדכניים</label></div><div class="notice">אין להעלות לאתר ציבורי מסמכים אישיים, פרטי חיילים או מידע צבאי מוגבל. העברת מסמכים תיעשה רק בערוץ הצבאי המאושר.</div></section>
+<section class="panel" id="contact"><h2>יצירת קשר</h2><p class="muted">פרטי משרד הת״ש, שעות קבלה וערוצי פנייה יתווספו לאחר אימות ואישור לפרסום.</p><div class="notice">הפורטל בשלבי הקמה. יש לאמת זכאות והנחיות מול סגל הת״ש והגורמים המוסמכים.</div></section>
+</main><footer><b>משרד ת״ש · חטיבת ההפעלה ז״י</b><br>מידע להכוונה ראשונית בלבד · יש לאמת הנחיות מול הגורמים המוסמכים.</footer>
+<script>
+const s=document.getElementById('search'),cards=[...document.querySelectorAll('.tile')],empty=document.getElementById('empty');
+s.addEventListener('input',()=>{let q=s.value.trim().toLowerCase(),n=0;cards.forEach(c=>{let ok=(c.innerText+' '+c.dataset.key).toLowerCase().includes(q);c.hidden=!ok;if(ok)n++});empty.hidden=n>0});
+</script></body></html>
